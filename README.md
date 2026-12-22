@@ -34,14 +34,14 @@ La cuantización a INT8 reduce el tamaño unas tres veces sin pérdida medible d
 
 ## Publicación en GitHub Pages
 
-Publicada en https://irconde.github.io/ondevice-detector/ (Settings > Pages > Source: rama `main`, carpeta raíz). Falta probarla en un móvil real.
+Publicada en https://irconde.github.io/ondevice-detector/ (Settings > Pages > Source: rama `main`, carpeta raíz). Probada en un móvil real (iPhone, un hilo): carga del modelo 3,7 s, inferencia 778 ms, 2 peces detectados en la imagen de ejemplo.
 
 Ningún fichero supera el límite de 100 MB de GitHub. La página es estática y se puede servir también con `python -m http.server` desde la raíz del repositorio.
 
 ## Limitaciones conocidas
 
 - GitHub Pages no envía las cabeceras COOP y COEP, por lo que WebAssembly corre con un solo hilo (`numThreads = 1`). La latencia en un móvil será mayor que la medida en escritorio con dos hilos (526 ms para INT8 en Node).
-- Probada en Chrome headless de escritorio, donde detecta 8 peces en la imagen de ejemplo. Sin probar todavía en móvil real.
+- Probada en Chrome headless de escritorio, donde detecta 8 peces en la imagen de ejemplo. En un iPhone real tardó 778 ms por imagen (mediana de 3 ejecuciones) con un hilo; es una sola prueba en un modelo de móvil.
 - En Mac con chip M4 la variante INT8 resultó más lenta que FP32 en CPU, al contrario que en x86, donde es unas dos veces más rápida. Conviene medir en el dispositivo de destino.
 
 ## Imagen de ejemplo
