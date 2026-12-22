@@ -50,4 +50,11 @@ Ningún fichero supera el límite de 100 MB de GitHub. La página es estática y
 
 ## Datos del modelo y licencia
 
-El modelo se calibró y evaluó con imágenes de la versión 1 del proyecto `aquarium-respaldo` de Roboflow, sujetas a la [Platform Dataset License 1.0](https://roboflow.com/platform-dataset-license-1-0). Esa licencia permite compartir modelos entrenados con el dataset, pero restringe la redistribución de las imágenes a la plataforma de Roboflow. Este repositorio no contiene imágenes del dataset. La licencia del código está pendiente de decidir.
+El modelo se calibró y evaluó con imágenes de la versión 1 del proyecto `aquarium-respaldo` de Roboflow, sujetas a la [Platform Dataset License 1.0](https://roboflow.com/platform-dataset-license-1-0). Esa licencia permite compartir modelos entrenados con el dataset, pero restringe la redistribución de las imágenes a la plataforma de Roboflow. Este repositorio no contiene imágenes del dataset. 
+## Licencia del código
+
+El código propio de este repositorio (`index.html`) se publica bajo licencia [MIT](LICENSE). No cubre el resto de componentes, que conservan la suya:
+
+- `ort/`: ONNX Runtime Web, de Microsoft, licencia MIT.
+- `model/`: pesos derivados de RF-DETR nano (Roboflow); comprueba la licencia del modelo base en el [repositorio de RF-DETR](https://github.com/roboflow/rf-detr) antes de reutilizarlos.
+- `ejemplo.jpg`: CC BY-SA 4.0, ver arriba.
