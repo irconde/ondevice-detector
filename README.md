@@ -18,7 +18,7 @@ Forma parte del bloque de aprendizaje automático en el dispositivo (on-device M
 | `index.html` | Interfaz y lógica (preprocesado, inferencia, posprocesado y dibujo) |
 | `ort/` | ONNX Runtime Web 1.31.1, solo el backend WebAssembly |
 | `model/rfdetr-nano_int8.onnx` | RF-DETR nano, INT8, entrada de 384 px, calibrado con 20 imágenes de entrenamiento |
-| `ejemplo.jpg` | Imagen de prueba del conjunto de test |
+| `ejemplo.jpg` | Imagen de ejemplo de Wikimedia Commons (CC BY-SA 4.0), ver abajo |
 | `.nojekyll` | Evita que GitHub Pages procese los ficheros con Jekyll |
 
 ## Modelo y cifras de referencia
